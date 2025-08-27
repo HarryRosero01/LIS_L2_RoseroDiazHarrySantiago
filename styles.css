@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/*  CONTENEDOR SUPERIOR /*
+/* Crea un contenedor con grid de 2 columnas */
+.grid-container-superior {
+  display: grid;
+  /* Define el tamaño de las columnas: 30% y 70% del ancho disponible */
+  grid-template-columns: 30% 70%;
+  /* Centra verticalmente los elementos dentro del grid */
+  align-items: center;
+}
+
+#center h1 {
+  color: #6a0dad;
+  text-align: center;
+}
+.center {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+/*  CONTENEDOR PRINCIPAL /*
+/* Crea un contenedor con grid de 3 columnas */
+.grid-container {
+  display: grid;
+  /* Define el tamaño de las columnas: 32%, 34% y 32% */
+  grid-template-columns: 32% 34% 32%;
+  /* Espacio entre las celdas del grid */
+  gap: 10px;
+}
+
+#lenguaje1, #lenguaje2, #lenguaje3, #lenguaje4, #lenguaje5, #lenguaje6 {
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 14px;
+}
+.grid-container h2 {
+  margin-bottom: 8px; /* separa el título del texto */
+}
+
+/* Estilo para párrafos dentro del grid principal */
+.grid-container p {
+  margin-bottom: 9px;
+}
+
+/* Estilo para imágenes dentro del grid principal */
+.grid-container img {
+  margin-top: 10px;
+}
+
+#lenguaje1 { background-color: #ef56a8f3;
+             border: 2px solid #ba0063f3; 
+             text-align: right;
+             color: #0025aa;}  /* Go */
+#lenguaje2 { background-color: #b5e48c; 
+             border: 2px solid #56b800;
+             text-align: center;
+             color: #0025aa;}  /* Java */
+#lenguaje3 { background-color: #90caf9; 
+             border: 2px solid #0068be;
+             text-align: left;
+             color: #000000;}  /* C++ */
+#lenguaje4 { background-color: #9bb1ff;
+             border: 2px solid #0026ae;
+             text-align: left; 
+             color: #0025aa;}  /* JavaScript */
+#lenguaje5 { background-color: #d9ed92;
+             border: 2px solid #9dc900;
+             text-align: center;
+             color: #0025aa; }  /* Swift */
+#lenguaje6 { background-color: #f08080;
+             border: 2px solid #df0000;
+             text-align: right; 
+             color: #0025aa;}  /* TypeScript */
+
+/*  CONTENEDOR INFERIOR  */
+.grid-container-inferior{
+  background-color: #ffedb4;
+  color: #6a0dad;
+  text-align: center ;
+  border-radius: 1px;
+  padding: 25px;
+}
+
+/* Estilo para el título dentro del contenedor inferior */
+.grid-container-inferior h3 {
+  text-align: center; /* Centra el texto */
+  margin-bottom: 8px; /* Espacio inferior */
+}
+
+/* Estilo para párrafos dentro del contenedor inferior */
+.grid-container-inferior p {
+  text-align: left;  /* Alinea el texto a la izquierda */
+}
+
